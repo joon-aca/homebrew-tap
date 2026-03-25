@@ -5,7 +5,7 @@ Homebrew tap for [Prompt Timer](https://github.com/joon/prompt-timer).
 ## Install
 
 ```sh
-brew tap joon/tap
+brew tap joon-aca/tap
 brew install --cask prompt-timer
 ```
 

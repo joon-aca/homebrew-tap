@@ -1,11 +1,11 @@
 cask "prompt-timer" do
   version "1.0"
-  sha256 "REPLACE_WITH_SHA256_FROM_BUILD_DMG"
+  sha256 "7817895400edaeac8b1e9045d863cb625bcb38b104fdf907af03257714ef9b96"
 
-  url "https://github.com/joon/prompt-timer/releases/download/v#{version}/PromptTimer-#{version}.dmg"
+  url "https://github.com/joon-aca/prompt-timer/releases/download/v#{version}/PromptTimer-#{version}.dmg"
   name "Prompt Timer"
   desc "Keyboard-driven menu bar timer with a CLI"
-  homepage "https://github.com/joon/prompt-timer"
+  homepage "https://github.com/joon-aca/prompt-timer"
 
   app "Prompt Timer.app"
   binary "#{appdir}/Prompt Timer.app/Contents/Resources/timer", target: "timer"
